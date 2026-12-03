@@ -1,0 +1,480 @@
+player,bat_hand,bowl_type,bowl_group,confidence,source
+A Ashish Reddy,,,pace,0.84,inferred
+A Badoni,R,,,,seed
+A Chandila,,,spin,1.0,inferred
+A Choudhary,,,pace,0.91,inferred
+A Flintoff,,,pace,0.67,inferred
+A Kamboj,,right-arm pace,pace,1.0,seed
+A Kumble,,,spin,1.0,inferred
+A Manohar,R,,,,seed
+A Mhatre,R,,,,seed
+A Mishra,,leg-spin,spin,1.0,seed
+A Mithun,,,pace,0.91,inferred
+A Nehra,,,pace,0.97,inferred
+A Nortje,,right-arm pace,pace,1.0,seed
+A Raghuvanshi,R,,,,seed
+A Singh,,,pace,0.99,inferred
+A Symonds,,,spin,0.97,inferred
+A Zampa,,leg-spin,spin,1.0,seed
+AA Chavan,,,pace,0.85,inferred
+AA Jhunjhunwala,,,spin,0.95,inferred
+AB Agarkar,,,pace,0.92,inferred
+AB Dinda,,,pace,0.96,inferred
+AB McDonald,,,spin,0.88,inferred
+AC Thomas,,,pace,1.0,inferred
+AD Mascarenhas,,,spin,0.74,inferred
+AD Mathews,,,spin,0.8,inferred
+AD Russell,R,right-arm pace,pace,1.0,seed
+AF Milne,,,pace,1.0,inferred
+AG Murtaza,,,spin,0.92,inferred
+AJ Hosein,,left-arm orthodox,spin,1.0,seed
+AJ Tye,,,pace,1.0,inferred
+AK Markram,R,off-spin,spin,1.0,seed
+AL Menaria,,,spin,1.0,inferred
+AM Ghazanfar,,off-spin,spin,1.0,seed
+AM Nayar,,,spin,0.98,inferred
+AM Rahane,R,,,,seed
+AM Salvi,,,pace,0.95,inferred
+AN Ahmed,,,pace,0.96,inferred
+AP Dole,,,pace,1.0,inferred
+AR Patel,L,left-arm orthodox,spin,1.0,seed
+AS Joseph,,right-arm pace,pace,1.0,seed
+AS Rajpoot,,,pace,0.99,inferred
+AS Roy,,left-arm orthodox,spin,1.0,seed
+AU Rashid,,,spin,1.0,inferred
+Abdul Samad,R,,,,seed
+Abhishek Sharma,L,left-arm orthodox,spin,1.0,seed
+Abishek Porel,L,,,,seed
+Akash Deep,,right-arm pace,pace,1.0,seed
+Akash Madhwal,,right-arm pace,pace,1.0,seed
+Akash Singh,,left-arm pace,pace,1.0,seed
+Anand Rajan,,,pace,1.0,inferred
+Aniket Verma,R,,,,seed
+Ankit Sharma,,,spin,0.94,inferred
+Ankit Soni,,,spin,1.0,inferred
+Anureet Singh,,,pace,0.99,inferred
+Arjun Tendulkar,,,pace,1.0,inferred
+Arshad Khan,,left-arm pace,pace,1.0,seed
+Arshdeep Singh,,left-arm pace,pace,1.0,seed
+Ashok Sharma,,right-arm pace,pace,1.0,seed
+Ashutosh Sharma,R,,,,seed
+Ashwani Kumar,,left-arm pace,pace,1.0,seed
+Atharva Taide,L,,,,seed
+Auqib Nabi,,,pace,0.97,inferred
+Avesh Khan,,right-arm pace,pace,1.0,seed
+Azhar Mahmood,,,pace,0.92,inferred
+Azmatullah Omarzai,,right-arm pace,pace,1.0,seed
+B Akhil,,,spin,1.0,inferred
+B Kumar,,right-arm pace,pace,1.0,seed
+B Laughlin,,,pace,1.0,inferred
+B Lee,,,pace,0.99,inferred
+B Sai Sudharsan,L,,,,seed
+B Stanlake,,,spin,0.65,inferred
+BA Bhatt,,,pace,0.51,inferred
+BA Stokes,,,pace,0.98,inferred
+BAW Mendis,,,spin,0.82,inferred
+BB Sran,,,pace,0.97,inferred
+BCJ Cutting,,,spin,0.59,inferred
+BE Hendricks,,,pace,1.0,inferred
+BJ Hodge,,,spin,0.96,inferred
+BW Hilfenhaus,,,pace,1.0,inferred
+Basil Thampi,,,pace,0.98,inferred
+Bipul Sharma,,,spin,0.98,inferred
+Brijesh Sharma,,right-arm pace,pace,1.0,seed
+C Bosch,,right-arm pace,pace,1.0,seed
+C Connolly,L,,,,seed
+C Green,R,right-arm pace,pace,1.0,seed
+C Sakariya,,,pace,0.99,inferred
+C de Grandhomme,,,spin,0.87,inferred
+CH Gayle,,,spin,0.93,inferred
+CH Morris,,,pace,0.99,inferred
+CJ Anderson,,,pace,0.99,inferred
+CJ Jordan,,right-arm pace,pace,1.0,seed
+CK Langeveldt,,,pace,1.0,inferred
+CR Brathwaite,,,pace,0.6,inferred
+CR Woakes,,,pace,1.0,inferred
+CRD Fernando,,,pace,1.0,inferred
+CV Varun,,leg-spin,spin,1.0,seed
+D Brevis,R,,,,seed
+D Ferreira,R,,,,seed
+D Padikkal,L,,,,seed
+D Pretorius,,,pace,1.0,inferred
+D Wiese,,,pace,0.74,inferred
+DA Miller,L,,,,seed
+DA Warner,L,,,,seed
+DE Bollinger,,,pace,1.0,inferred
+DG Nalkande,,,pace,0.98,inferred
+DJ Bravo,,,pace,0.99,inferred
+DJ Hooda,R,,spin,0.99,seed
+DJ Hussey,,,spin,0.99,inferred
+DJ Mitchell,R,,,,seed
+DJ Muthuswami,,,pace,0.9,inferred
+DJ Willey,,,pace,0.84,inferred
+DJG Sammy,,,spin,0.62,inferred
+DL Chahar,,right-arm pace,pace,1.0,seed
+DL Vettori,,,spin,0.99,inferred
+DNT Zoysa,,,pace,0.94,inferred
+DP Conway,L,,,,seed
+DP Nannes,,,pace,1.0,inferred
+DP Vijaykumar,,,pace,0.99,inferred
+DR Sams,,,pace,0.96,inferred
+DR Smith,,,spin,0.71,inferred
+DS Kulkarni,,,pace,0.93,inferred
+DS Rathi,,leg-spin,spin,1.0,seed
+DT Christian,,,pace,0.8,inferred
+DW Steyn,,,pace,0.97,inferred
+Dhruv Jurel,R,,,,seed
+E Malinga,,right-arm pace,pace,1.0,seed
+F du Plessis,R,,,,seed
+FA Allen,,,spin,1.0,inferred
+FH Allen,R,,,,seed
+FH Edwards,,,pace,1.0,inferred
+Fazalhaq Farooqi,,left-arm pace,pace,1.0,seed
+G Coetzee,,right-arm pace,pace,1.0,seed
+GB Hogg,,,spin,1.0,inferred
+GC Viljoen,,,pace,1.0,inferred
+GD McGrath,,,pace,0.97,inferred
+GHS Garton,,,pace,0.98,inferred
+GJ Maxwell,R,off-spin,spin,1.0,seed
+Gagandeep Singh,,,spin,0.51,inferred
+Gurjapneet Singh,,left-arm pace,pace,1.0,seed
+Gurkeerat Singh,,,spin,0.98,inferred
+H Klaasen,R,,,,seed
+HC Brook,R,,,,seed
+HF Gurney,,,pace,0.96,inferred
+HH Pandya,R,right-arm pace,pace,1.0,seed
+HR Shokeen,,,spin,0.76,inferred
+HV Patel,,right-arm pace,pace,1.0,seed
+Harbhajan Singh,,,spin,1.0,inferred
+Harmeet Singh,,,pace,0.74,inferred
+Harpreet Brar,,left-arm orthodox,spin,1.0,seed
+Harsh Dubey,,left-arm orthodox,spin,1.0,seed
+Harshit Rana,,right-arm pace,pace,1.0,seed
+I Sharma,,right-arm pace,pace,1.0,seed
+I Udana,,,pace,1.0,inferred
+IC Pandey,,,pace,0.53,inferred
+IK Pathan,,,pace,0.91,inferred
+IS Sodhi,,,spin,1.0,inferred
+Imran Tahir,,,spin,0.9,inferred
+Iqbal Abdulla,,,spin,0.98,inferred
+Ishan Kishan,L,,,,seed
+J Botha,,,spin,0.99,inferred
+J Fraser-McGurk,R,,,,seed
+J Little,,left-arm pace,pace,1.0,seed
+J Overton,,right-arm pace,pace,1.0,seed
+J Suchith,,,spin,1.0,inferred
+J Syed Mohammad,,,spin,1.0,inferred
+J Theron,,,pace,1.0,inferred
+J Yadav,,,spin,0.98,inferred
+JA Duffy,,right-arm pace,pace,1.0,seed
+JA Morkel,,,pace,0.95,inferred
+JA Richardson,,,pace,0.94,inferred
+JC Archer,,right-arm pace,pace,1.0,seed
+JC Buttler,R,,,,seed
+JD Ryder,,,spin,0.96,inferred
+JD Unadkat,,left-arm pace,pace,1.0,seed
+JDP Oram,,,pace,0.99,inferred
+JDS Neesham,,,spin,0.69,inferred
+JE Taylor,,,pace,1.0,inferred
+JEC Franklin,,,spin,0.78,inferred
+JH Kallis,,,pace,0.62,inferred
+JJ Bumrah,,right-arm pace,pace,1.0,seed
+JJ Roy,R,,,,seed
+JJ van der Wath,,,pace,1.0,inferred
+JL Pattinson,,,pace,0.83,inferred
+JM Bairstow,R,,,,seed
+JM Sharma,R,,,,seed
+JO Holder,,right-arm pace,pace,1.0,seed
+JP Behrendorff,,left-arm pace,pace,1.0,seed
+JP Duminy,,,spin,0.98,inferred
+JP Faulkner,,,pace,0.99,inferred
+JP Inglis,R,,,,seed
+JR Hazlewood,,right-arm pace,pace,1.0,seed
+JR Hopes,,,pace,0.97,inferred
+Jaskaran Singh,,,pace,1.0,inferred
+Joginder Sharma,,,spin,0.6,inferred
+K Goel,,,spin,1.0,inferred
+K Gowtham,,,spin,0.99,inferred
+K Kartikeya,,left-arm orthodox,spin,1.0,seed
+K Khejroliya,,,pace,0.96,inferred
+K Rabada,,right-arm pace,pace,1.0,seed
+KA Jamieson,,right-arm pace,pace,1.0,seed
+KA Pollard,,,pace,0.57,inferred
+KC Cariappa,,,spin,1.0,inferred
+KD Karthik,R,,,,seed
+KH Pandya,L,left-arm orthodox,spin,1.0,seed
+KJ Abbott,,,pace,0.99,inferred
+KK Ahmed,,left-arm pace,pace,1.0,seed
+KK Cooper,,,pace,1.0,inferred
+KL Nagarkoti,,,spin,0.56,inferred
+KL Rahul,R,,,,seed
+KM Asif,,,pace,0.89,inferred
+KMA Paul,,,pace,0.92,inferred
+KMDN Kulasekara,,,pace,0.99,inferred
+KP Appanna,,,spin,1.0,inferred
+KP Pietersen,,,spin,0.89,inferred
+KR Mayers,L,,,,seed
+KR Sen,,,pace,0.97,inferred
+KT Maphaka,,,pace,1.0,inferred
+KV Sharma,,leg-spin,spin,1.0,seed
+KW Richardson,,,pace,0.99,inferred
+Kamran Khan,,,pace,0.99,inferred
+Karanveer Singh,,,spin,0.95,inferred
+Kartik Tyagi,,right-arm pace,pace,1.0,seed
+Kuldeep Yadav,,left-arm wrist-spin,spin,1.0,seed
+L Balaji,,,pace,0.97,inferred
+L Ngidi,,right-arm pace,pace,1.0,seed
+LE Plunkett,,,pace,0.9,inferred
+LH Ferguson,,right-arm pace,pace,1.0,seed
+LJ Wright,,,pace,0.98,inferred
+LR Shukla,,,pace,0.57,inferred
+LS Livingstone,R,leg-spin,spin,1.0,seed
+Lalit Yadav,,,spin,0.82,inferred
+M Ashwin,,,spin,0.93,inferred
+M Jansen,R,left-arm pace,pace,1.0,seed
+M Kartik,,,spin,1.0,inferred
+M Markande,,leg-spin,spin,1.0,seed
+M Morkel,,,pace,0.94,inferred
+M Muralitharan,,,spin,0.97,inferred
+M Ntini,,,pace,0.91,inferred
+M Pathirana,,right-arm pace,pace,1.0,seed
+M Prasidh Krishna,,right-arm pace,pace,1.0,seed
+M Shahrukh Khan,R,,,,seed
+M Siddharth,,left-arm orthodox,spin,1.0,seed
+M Theekshana,,off-spin,spin,1.0,seed
+M Tiwari,,,pace,0.95,inferred
+M de Lange,,,pace,0.99,inferred
+MA Agarwal,R,,,,seed
+MA Starc,,left-arm pace,pace,1.0,seed
+MA Wood,,,pace,1.0,inferred
+MC Henriques,,,spin,0.85,inferred
+MF Maharoof,,,pace,0.96,inferred
+MG Bracewell,,,spin,0.98,inferred
+MG Johnson,,,pace,0.97,inferred
+MJ Clarke,,,spin,1.0,inferred
+MJ Henry,,right-arm pace,pace,1.0,seed
+MJ McClenaghan,,,pace,0.99,inferred
+MJ Santner,,left-arm orthodox,spin,1.0,seed
+MK Lomror,L,,spin,1.0,seed
+MK Pandey,R,,,,seed
+MM Ali,L,off-spin,spin,1.0,seed
+MM Patel,,,pace,0.64,inferred
+MM Sharma,,right-arm pace,pace,1.0,seed
+MN Samuels,,,pace,0.59,inferred
+MP Stoinis,R,right-arm pace,pace,1.0,seed
+MP Yadav,,right-arm pace,pace,1.0,seed
+MR Marsh,R,right-arm pace,pace,1.0,seed
+MS Dhoni,R,,,,seed
+MS Gony,,,pace,0.86,inferred
+Mayank Dagar,,left-arm orthodox,spin,1.0,seed
+Mohammad Asif,,,pace,1.0,inferred
+Mohammad Hafeez,,,spin,1.0,inferred
+Mohammad Nabi,,,spin,0.99,inferred
+Mohammed Shami,,right-arm pace,pace,1.0,seed
+Mohammed Siraj,,right-arm pace,pace,1.0,seed
+Mohsin Khan,,left-arm pace,pace,1.0,seed
+Mujeeb Ur Rahman,,,spin,0.8,inferred
+Mukesh Choudhary,,left-arm pace,pace,1.0,seed
+Mukesh Kumar,,right-arm pace,pace,1.0,seed
+Mustafizur Rahman,,left-arm pace,pace,1.0,seed
+N Burger,,left-arm pace,pace,1.0,seed
+N Pooran,L,,,,seed
+N Rana,L,,spin,0.99,seed
+N Thushara,,right-arm pace,pace,1.0,seed
+N Wadhera,L,,,,seed
+NLTC Perera,,,pace,0.88,inferred
+NM Coulter-Nile,,,pace,0.96,inferred
+NT Ellis,,right-arm pace,pace,1.0,seed
+Naman Dhir,R,,,,seed
+Navdeep Saini,,,pace,0.93,inferred
+Naveen-ul-Haq,,right-arm pace,pace,1.0,seed
+Nithish Kumar Reddy,R,right-arm pace,pace,1.0,seed
+Noor Ahmad,,left-arm wrist-spin,spin,1.0,seed
+O Thomas,,,pace,1.0,inferred
+OC McCoy,,,pace,1.0,inferred
+OF Smith,,,pace,0.96,inferred
+P Amarnath,,,pace,0.59,inferred
+P Awana,,,pace,0.87,inferred
+P Dubey,,,spin,0.97,inferred
+P Kumar,,,pace,0.99,inferred
+P Negi,,,spin,1.0,inferred
+P Nissanka,R,,,,seed
+P Parameswaran,,,pace,0.69,inferred
+P Sahu,,,spin,1.0,inferred
+P Simran Singh,L,,,,seed
+P Suyal,,,pace,1.0,inferred
+PC Valthaty,,,spin,0.96,inferred
+PD Collingwood,,,spin,0.95,inferred
+PD Salt,R,,,,seed
+PJ Cummins,R,right-arm pace,pace,1.0,seed
+PJ Sangwan,,,pace,0.9,inferred
+PP Chawla,,leg-spin,spin,1.0,seed
+PP Hinge,,,pace,1.0,inferred
+PP Ojha,,,spin,1.0,inferred
+PP Shaw,R,,,,seed
+PV Tambe,,,spin,1.0,inferred
+PVD Chameera,,right-arm pace,pace,1.0,seed
+PWH de Silva,,leg-spin,spin,1.0,seed
+Pankaj Singh,,,pace,0.81,inferred
+Parvez Rasool,,,spin,0.98,inferred
+Prince Yadav,,right-arm pace,pace,1.0,seed
+Priyansh Arya,L,,,,seed
+Q de Kock,L,,,,seed
+R Ashwin,R,off-spin,spin,1.0,seed
+R Bhatia,,,spin,0.96,inferred
+R Dhawan,,,spin,0.52,inferred
+R McLaren,,,pace,0.99,inferred
+R Parag,R,leg-spin,spin,1.0,seed
+R Powell,R,,,,seed
+R Rampaul,,,pace,0.97,inferred
+R Ravindra,L,,,,seed
+R Sai Kishore,,left-arm orthodox,spin,1.0,seed
+R Sathish,,,spin,0.78,inferred
+R Sharma,,,spin,0.99,inferred
+R Shepherd,,right-arm pace,pace,1.0,seed
+R Shukla,,,pace,1.0,inferred
+R Tewatia,L,,spin,1.0,seed
+R Vinay Kumar,,,pace,0.94,inferred
+RA Jadeja,L,left-arm orthodox,spin,1.0,seed
+RA Tripathi,R,,,,seed
+RD Chahar,,leg-spin,spin,1.0,seed
+RD Gaikwad,R,,,,seed
+RD Rickelton,L,,,,seed
+RE van der Merwe,,,spin,0.9,inferred
+RG Sharma,R,,spin,0.95,seed
+RJ Gleeson,,,pace,0.99,inferred
+RJ Harris,,,pace,1.0,inferred
+RJW Topley,,left-arm pace,pace,1.0,seed
+RK Singh,L,,,,seed
+RM Patidar,R,,,,seed
+RN ten Doeschate,,,spin,0.97,inferred
+RP Meredith,,,pace,1.0,inferred
+RP Singh,,,pace,0.99,inferred
+RR Pant,L,,,,seed
+RR Powar,,,spin,1.0,inferred
+RR Raje,,,spin,0.56,inferred
+RR Rossouw,L,,,,seed
+RS Bopara,,,pace,0.51,inferred
+RV Gomez,,,spin,0.98,inferred
+Raghu Sharma,,,spin,1.0,inferred
+Rahmanullah Gurbaz,R,,,,seed
+Ramandeep Singh,R,,,,seed
+Rashid Khan,R,leg-spin,spin,1.0,seed
+Rasikh Salam,,right-arm pace,pace,1.0,seed
+Ravi Bishnoi,,leg-spin,spin,1.0,seed
+S Aravind,,,pace,0.94,inferred
+S Badree,,,spin,0.72,inferred
+S Dhawan,L,,,,seed
+S Dube,L,,pace,0.91,seed
+S Gopal,,,spin,1.0,inferred
+S Kaul,,,pace,0.93,inferred
+S Kaushik,,,spin,0.84,inferred
+S Ladda,,,spin,1.0,inferred
+S Lamichhane,,,spin,1.0,inferred
+S Nadeem,,,spin,1.0,inferred
+S Narwal,,,pace,0.99,inferred
+S Randiv,,,spin,1.0,inferred
+S Sandeep Warrier,,,pace,0.88,inferred
+S Sreesanth,,,pace,0.95,inferred
+S Tyagi,,,pace,0.93,inferred
+SA Yadav,R,,,,seed
+SB Bangar,,,spin,0.84,inferred
+SB Jakati,,,spin,1.0,inferred
+SB Styris,,,pace,0.72,inferred
+SB Wagh,,,pace,1.0,inferred
+SC Ganguly,,,spin,0.98,inferred
+SE Bond,,,pace,0.87,inferred
+SE Rutherford,L,,,,seed
+SH Johnson,,left-arm pace,pace,1.0,seed
+SJ Srivastava,,,pace,0.98,inferred
+SK Raina,,,spin,0.99,inferred
+SK Trivedi,,,spin,0.59,inferred
+SK Warne,,,spin,1.0,inferred
+SL Malinga,,,pace,0.99,inferred
+SM Curran,L,left-arm pace,pace,1.0,seed
+SM Harwood,,,pace,1.0,inferred
+SM Pollock,,,spin,0.99,inferred
+SMSM Senanayake,,,spin,0.99,inferred
+SN Khan,R,,,,seed
+SN Thakur,,right-arm pace,pace,1.0,seed
+SO Hetmyer,L,,,,seed
+SP Narine,L,off-spin,spin,1.0,seed
+SR Dubey,,,pace,1.0,inferred
+SR Watson,,,pace,0.96,inferred
+SS Cottrell,,,pace,0.99,inferred
+SS Iyer,R,,,,seed
+ST Jayasuriya,,,spin,0.99,inferred
+STR Binny,,,spin,0.89,inferred
+SV Samson,R,,,,seed
+SW Tait,,,pace,1.0,inferred
+Sakib Hussain,,right-arm pace,pace,1.0,seed
+Sameer Rizvi,R,,,,seed
+Sandeep Sharma,,right-arm pace,pace,1.0,seed
+Shahbaz Ahmed,L,left-arm orthodox,spin,1.0,seed
+Shahid Afridi,,,pace,0.78,inferred
+Shakib Al Hasan,,,spin,1.0,inferred
+Shashank Singh,R,,spin,0.72,seed
+Shivam Mavi,,,pace,0.99,inferred
+Shivam Sharma,,,spin,0.98,inferred
+Shivang Kumar,,left-arm wrist-spin,spin,1.0,seed
+Shoaib Ahmed,,,spin,0.61,inferred
+Shubman Gill,R,,,,seed
+Sikandar Raza,,,spin,1.0,inferred
+Simarjeet Singh,,right-arm pace,pace,1.0,seed
+Sohail Tanvir,,,pace,1.0,inferred
+Suyash Sharma,,leg-spin,spin,1.0,seed
+Swapnil Singh,,,spin,0.98,inferred
+T Natarajan,,left-arm pace,pace,1.0,seed
+T Shamsi,,,spin,1.0,inferred
+T Stubbs,R,,,,seed
+T Thushara,,,pace,0.99,inferred
+TA Boult,,left-arm pace,pace,1.0,seed
+TG Southee,,,pace,0.99,inferred
+TH David,R,,,,seed
+TK Curran,,,pace,1.0,inferred
+TL Suman,,,spin,0.97,inferred
+TM Dilshan,,,spin,1.0,inferred
+TM Head,L,,spin,1.0,seed
+TP Sudhindra,,,pace,0.97,inferred
+TS Mills,,,pace,1.0,inferred
+TU Deshpande,,right-arm pace,pace,1.0,seed
+Tilak Varma,L,,,,seed
+UT Yadav,,right-arm pace,pace,1.0,seed
+Umar Gul,,,pace,1.0,inferred
+Umran Malik,,right-arm pace,pace,1.0,seed
+V Kohli,R,,spin,0.98,seed
+V Nigam,,leg-spin,spin,1.0,seed
+V Pratap Singh,,,pace,0.94,inferred
+V Puthur,,,spin,0.87,inferred
+V Sehwag,,,spin,1.0,inferred
+V Shankar,R,,spin,0.72,seed
+V Suryavanshi,L,,,,seed
+V Viyaskanth,,,spin,0.88,inferred
+VG Arora,,right-arm pace,pace,1.0,seed
+VR Aaron,,,pace,0.98,inferred
+VR Iyer,L,,pace,0.99,seed
+VRV Singh,,,pace,0.72,inferred
+VS Malik,,,spin,0.66,inferred
+VY Mahesh,,,pace,0.72,inferred
+Vijaykumar Vyshak,,right-arm pace,pace,1.0,seed
+W O'Rourke,,,pace,0.99,inferred
+WA Mota,,,pace,0.77,inferred
+WD Parnell,,left-arm pace,pace,1.0,seed
+WG Jacks,R,off-spin,spin,1.0,seed
+WP Saha,R,,,,seed
+WPUJC Vaas,,,pace,0.74,inferred
+Washington Sundar,L,off-spin,spin,1.0,seed
+XC Bartlett,,right-arm pace,pace,1.0,seed
+Y Nagar,,,spin,0.94,inferred
+Y Venugopal Rao,,,spin,0.89,inferred
+YA Abdulla,,,pace,0.99,inferred
+YBK Jaiswal,L,,,,seed
+YK Pathan,,,spin,0.98,inferred
+YS Chahal,,leg-spin,spin,1.0,seed
+Yash Dayal,,left-arm pace,pace,1.0,seed
+Yash Raj Punja,,,spin,0.91,inferred
+Yash Thakur,,right-arm pace,pace,1.0,seed
+Yudhvir Singh,,right-arm pace,pace,1.0,seed
+Yuvraj Singh,,,spin,1.0,inferred
+Z Khan,,,pace,0.98,inferred
+Zeeshan Ansari,,leg-spin,spin,1.0,seed

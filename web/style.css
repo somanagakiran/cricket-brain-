@@ -1,0 +1,216 @@
+/* Cricket Brain - a coach's match notebook.
+   Paper, ink, ruled lines. One blue for the batting side, one red for the bowling side. */
+
+:root {
+  --paper: #f7f4ed;
+  --paper-2: #fffdf8;        /* cards / tables */
+  --rule: #e2dccf;           /* ruled lines */
+  --rule-strong: #c9c0ae;
+  --ink: #1e1c19;
+  --ink-2: #4f4a42;
+  --ink-3: #8a8378;
+  --bat: #2a78d6;            /* batting side / "good for us when batting" */
+  --bowl: #e34948;           /* bowling side */
+  --neutral: #efebe3;
+  --wicket: #1e1c19;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body {
+  margin: 0; color: var(--ink); background: var(--paper);
+  font: 16px/1.5 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 1180px; margin: 0 auto; padding: 8px 28px 56px; outline: none; }
+
+/* ---------- Masthead ---------- */
+.masthead {
+  max-width: 1180px; margin: 0 auto; padding: 26px 28px 0;
+  display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 14px;
+  border-bottom: 2px solid var(--ink);
+}
+.wordmark { font: 600 30px/1 var(--serif); color: var(--ink); text-decoration: none; letter-spacing: -0.2px; }
+.tagline { font: italic 16px var(--serif); color: var(--ink-3); }
+.tabs { grid-column: 1 / -1; display: flex; gap: 2px; margin-top: 18px; flex-wrap: wrap; }
+.tabs a {
+  padding: 8px 14px 9px; color: var(--ink-2); text-decoration: none; font-size: 15px;
+  border: 1px solid transparent; border-bottom: none; border-radius: 4px 4px 0 0; margin-bottom: -2px;
+}
+.tabs a:hover { color: var(--ink); background: var(--paper-2); }
+.tabs a.active {
+  color: var(--ink); background: var(--paper); font-weight: 600;
+  border-color: var(--ink); border-bottom: 2px solid var(--paper);
+}
+.colophon { max-width: 1180px; margin: 0 auto; padding: 18px 28px 40px; color: var(--ink-3);
+            font-size: 13px; border-top: 1px solid var(--rule); }
+
+/* ---------- Type ---------- */
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+h1 { font-size: 34px; line-height: 1.15; margin: 30px 0 6px; letter-spacing: -0.3px; }
+h2 { font-size: 22px; margin: 0 0 4px; }
+h3 { font-size: 17px; margin: 0 0 8px; }
+.kicker { font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 6px; }
+.lede { font: 18px/1.5 var(--serif); color: var(--ink-2); margin: 0 0 22px; max-width: 760px; }
+.muted { color: var(--ink-3); }
+.num { font-variant-numeric: tabular-nums; }
+.small { font-size: 13px; }
+a { color: var(--ink); text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+
+/* ---------- Layout ---------- */
+.grid { display: grid; gap: 22px; }
+.grid > * { min-width: 0; }          /* let wide tables scroll inside their card instead of widening the page */
+.sheet { min-width: 0; overflow-wrap: anywhere; }
+.cols-2 { grid-template-columns: 1fr 1fr; }
+.cols-3-2 { grid-template-columns: 3fr 2fr; }
+.cols-2-3 { grid-template-columns: 2fr 3fr; }
+@media (max-width: 900px) { .cols-2, .cols-3-2, .cols-2-3 { grid-template-columns: 1fr; } }
+
+.sheet {
+  background: var(--paper-2); border: 1px solid var(--rule); border-radius: 3px;
+  padding: 20px 22px 22px;
+}
+.sheet > header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+                  border-bottom: 1px solid var(--rule); padding-bottom: 10px; margin-bottom: 14px; }
+.sheet > header p { margin: 0; }
+.section { margin-top: 26px; }
+
+/* ---------- Scoreboard input ---------- */
+.scoreboard {
+  display: flex; flex-wrap: wrap; align-items: flex-end; gap: 22px 28px;
+  background: var(--ink); color: #f4efe4; padding: 20px 24px; border-radius: 3px; margin: 18px 0 26px;
+}
+.scoreboard label { display: block; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+                    color: #b9b1a1; margin-bottom: 6px; }
+.scoreboard input, .scoreboard select {
+  background: transparent; color: #fffaf0; border: none; border-bottom: 1px solid #6d665a;
+  font: 600 30px/1.1 var(--serif); font-variant-numeric: tabular-nums; padding: 2px 0 4px; width: 84px;
+  border-radius: 0;
+}
+.scoreboard input:focus, .scoreboard select:focus { outline: none; border-bottom-color: #fffaf0; }
+.scoreboard select { font: 500 17px var(--sans); width: 250px; padding-bottom: 8px; }
+.scoreboard select option { color: var(--ink); }
+.scoreboard .slash { font: 600 30px var(--serif); color: #8f877a; padding-bottom: 6px; }
+.scoreboard .seg { display: flex; border: 1px solid #6d665a; border-radius: 3px; overflow: hidden; }
+.scoreboard .seg button {
+  background: transparent; color: #cfc7b6; border: none; padding: 9px 14px; font: 500 14px var(--sans); cursor: pointer;
+}
+.scoreboard .seg button[aria-pressed="true"] { background: #f4efe4; color: var(--ink); }
+.field { display: flex; flex-direction: column; }
+.inline { display: flex; align-items: flex-end; gap: 8px; }
+.error { color: #ffb4ab; font-size: 14px; min-height: 1em; flex-basis: 100%; margin: -8px 0 0; }
+
+/* ---------- Big number ---------- */
+.verdict { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.verdict .big { font: 600 72px/1 var(--serif); font-variant-numeric: tabular-nums; letter-spacing: -1.5px; }
+.verdict .big small { font-size: 36px; }
+.verdict p { margin: 0; font: 18px/1.4 var(--serif); color: var(--ink-2); max-width: 420px; }
+.tug { position: relative; height: 10px; background: var(--bowl); border-radius: 2px; margin: 18px 0 6px; overflow: hidden; }
+.tug span { position: absolute; inset: 0 auto 0 0; background: var(--bat); transition: width .35s ease; }
+.tug-labels { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-2); }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--rule); }
+.facts div { font-size: 14px; color: var(--ink-3); }
+.facts b { display: block; font: 600 20px var(--serif); color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* ---------- Next ball ---------- */
+.balls { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.ball { border: 1px solid var(--rule); border-radius: 3px; padding: 10px 8px 9px; text-align: center; background: var(--paper); }
+.ball .o { font: 600 22px var(--serif); }
+.ball .o.w { color: var(--bowl); }
+.ball .d { font-size: 15px; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.ball .d.up { color: #1d6b2f; } .ball .d.down { color: #b0302f; }
+.ball .a { font-size: 12px; color: var(--ink-3); }
+
+/* ---------- Planner table ---------- */
+table { border-collapse: collapse; width: 100%; }
+.plan-table th, .plan-table td { text-align: center; font-variant-numeric: tabular-nums; }
+.plan-table th { font-weight: 500; font-size: 13px; color: var(--ink-3); padding: 4px 2px; }
+.plan-table th.row { text-align: right; padding-right: 10px; white-space: nowrap; }
+.plan-table td { font-size: 14px; padding: 9px 2px; border: 2px solid var(--paper-2); border-radius: 2px; }
+.plan-table td.level { outline: 1.5px solid var(--ink); outline-offset: -3px; font-weight: 600; }
+.needs { list-style: none; padding: 0; margin: 14px 0 0; }
+.needs li { padding: 7px 0; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 12px; }
+.needs li b { font: 600 18px var(--serif); font-variant-numeric: tabular-nums; }
+
+/* ---------- Ledger tables ---------- */
+.ledger th { text-align: left; font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
+             color: var(--ink-3); border-bottom: 1px solid var(--rule-strong); padding: 6px 8px; }
+.ledger td { padding: 8px 8px; border-bottom: 1px solid var(--rule); font-variant-numeric: tabular-nums; vertical-align: middle; }
+.ledger td.r, .ledger th.r { text-align: right; }
+.ledger tr.click { cursor: pointer; }
+.ledger tr.click:hover td { background: #f3eee3; }
+.ledger .win { font-weight: 600; }
+
+/* ---------- Plan notes (how to bowl to him) ---------- */
+.notes { list-style: none; margin: 0; padding: 0; counter-reset: n; }
+.notes li { counter-increment: n; display: grid; grid-template-columns: 30px 1fr auto; gap: 10px;
+            padding: 12px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.notes li::before { content: counter(n); font: 600 20px var(--serif); color: var(--ink-3); }
+.notes li p { margin: 0; font: 17px/1.45 var(--serif); }
+.notes .tag { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; margin-right: 6px; color: var(--ink-3); }
+.notes .tag.attack { color: #1d6b2f; } .notes .tag.avoid { color: #b0302f; }
+.evidence { font-size: 12px; color: var(--ink-3); white-space: nowrap; letter-spacing: 1px; }
+.evidence span { letter-spacing: 0; margin-left: 4px; }
+
+/* ---------- Bars vs league ---------- */
+.bar-row { display: grid; grid-template-columns: 150px 1fr 70px; gap: 12px; align-items: center; padding: 6px 0; }
+.bar-row .lbl { font-size: 14px; }
+.bar-row .track { position: relative; height: 12px; background: var(--neutral); border-radius: 2px; }
+.bar-row .fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ink-2); border-radius: 2px; }
+.bar-row .tick { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--bowl); }
+.bar-row .val { text-align: right; font-variant-numeric: tabular-nums; font-size: 14px; }
+
+/* ---------- Matrix (pace/spin x phase) ---------- */
+.matrix td, .matrix th { text-align: center; padding: 10px 6px; }
+.matrix th { font-weight: 500; font-size: 13px; color: var(--ink-3); }
+.matrix th.row { text-align: left; color: var(--ink); font-size: 15px; }
+.matrix td { border: 2px solid var(--paper-2); }
+.matrix td b { display: block; font: 600 20px var(--serif); font-variant-numeric: tabular-nums; }
+.matrix td span { font-size: 12px; }
+
+/* ---------- Controls ---------- */
+.picker { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 10px 0 18px; }
+.picker input, .picker select {
+  font: 16px var(--sans); padding: 8px 10px; border: 1px solid var(--rule-strong); background: var(--paper-2);
+  border-radius: 3px; color: var(--ink); min-width: 260px;
+}
+.picker input:focus, .picker select:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.chips button { font: 14px var(--sans); background: transparent; border: 1px solid var(--rule-strong); color: var(--ink-2);
+                padding: 5px 10px; border-radius: 3px; cursor: pointer; }
+.chips button:hover { border-color: var(--ink); color: var(--ink); }
+
+/* ---------- Charts ---------- */
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .axis text { font: 12px var(--sans); fill: var(--ink-3); }
+.chart .grid line { stroke: var(--rule); }
+.chart .ref { stroke: var(--rule-strong); stroke-dasharray: 4 4; }
+.tip {
+  position: absolute; pointer-events: none; background: var(--ink); color: #f8f3e8; font-size: 13px; line-height: 1.35;
+  padding: 7px 9px; border-radius: 3px; white-space: nowrap; transform: translate(-50%, calc(-100% - 12px));
+  opacity: 0; transition: opacity .1s;
+}
+.tip.on { opacity: 1; }
+.legend { display: flex; gap: 18px; font-size: 13px; color: var(--ink-2); margin-top: 8px; flex-wrap: wrap; }
+.legend i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 6px; }
+.legend i.dot { width: 9px; height: 9px; border-radius: 50%; }
+
+.turns { list-style: none; padding: 0; margin: 0; }
+.turns li { padding: 10px 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 54px 1fr auto; gap: 10px; }
+.turns .at { font-variant-numeric: tabular-nums; color: var(--ink-3); font-size: 14px; }
+.turns .sw { font-variant-numeric: tabular-nums; font-weight: 600; }
+
+.loading { color: var(--ink-3); font: italic 17px var(--serif); padding: 30px 0; }
+.empty { color: var(--ink-3); padding: 20px 0; }
+
+@media (max-width: 640px) {
+  main, .masthead, .colophon { padding-left: 16px; padding-right: 16px; }
+  h1 { font-size: 28px; }
+  .verdict .big { font-size: 56px; }
+  .balls { grid-template-columns: repeat(3, 1fr); }
+  .bar-row { grid-template-columns: 110px 1fr 56px; }
+  .scoreboard select { width: 100%; }
+}

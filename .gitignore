@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data is re-downloadable; keep the folders, not the contents
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Trained models and generated outputs (big / reproducible)
+models/*
+outputs/*
+!models/.gitkeep
+!outputs/.gitkeep

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cricket Brain · Match notes</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="#/live">Cricket Brain</a>
+    <span class="tagline">match notes for coaches</span>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#/live" data-tab="live">Live</a>
+      <a href="#/opposition" data-tab="opposition">Opposition</a>
+      <a href="#/grounds" data-tab="grounds">Grounds</a>
+      <a href="#/matches" data-tab="matches">Matches</a>
+      <a href="#/numbers" data-tab="numbers">How sure are we?</a>
+    </nav>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="colophon">
+    Built from public ball-by-ball records (Cricsheet). Every number here is worked out on this laptop.
+  </footer>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
